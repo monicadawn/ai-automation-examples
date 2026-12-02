@@ -7,6 +7,7 @@ A collection of automation projects for research, reporting, and other practical
 - [Canadian weather report](weather_report/README.md): Fetches Canadian weather forecasts and creates a PDF report. This project lives in this repository.
 - [PubMed literature search](https://github.com/monicadawn/pubmed-literature-search): Searches PubMed and ClinicalTrials.gov and exports research results. This project is maintained in a separate repository.
 - [AI agent instructions](https://github.com/monicadawn/ai-agent-instructions): Categorized, reusable Markdown instructions for code review, quality assurance, and research.
+- [Follow-up report](https://github.com/monicadawn/follow-up-report): Identifies overdue and upcoming tasks from a CSV file.
 - [Automation ideas and roadmap](ideas/README.md): Potential additions from the supplied project collection and other common business workflows.
 
 ## Using these projects
