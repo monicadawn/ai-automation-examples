@@ -8,6 +8,7 @@ A collection of automation projects for research, reporting, and other practical
 - [PubMed literature search](https://github.com/monicadawn/pubmed-literature-search): Searches PubMed and ClinicalTrials.gov and exports research results. This project is maintained in a separate repository.
 - [AI agent instructions](https://github.com/monicadawn/ai-agent-instructions): Categorized, reusable Markdown instructions for code review, quality assurance, and research.
 - [Follow-up report](https://github.com/monicadawn/follow-up-report): Identifies overdue and upcoming tasks from a CSV file.
+- [Bookkeeping review automations](https://github.com/monicadawn/bookkeeping-review-automations): Local invoice, receipt and month-end review examples.
 - [Automation ideas and roadmap](ideas/README.md): Potential additions from the supplied project collection and other common business workflows.
 
 ## Using these projects
