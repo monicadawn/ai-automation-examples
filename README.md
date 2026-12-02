@@ -1,5 +1,12 @@
-# AI projects and automation examples
+# AI automation examples
 
-Reusable examples for data gathering and report generation. Each project includes a README with purpose, setup, and usage notes. Never commit API keys, passwords, personal data, or local account files. Review and test scripts before connecting them to external services.
+A collection of automation projects for research, reporting, and other practical tasks. Choose a project below for its code, setup instructions, and usage notes.
 
-- [Canadian weather report](weather_report/README.md): Fetches weather forecasts and creates a PDF.
+## Projects
+
+- [Canadian weather report](weather_report/README.md): Fetches Canadian weather forecasts and creates a PDF report. This project lives in this repository.
+- [PubMed literature search](https://github.com/monicadawn/pubmed-literature-search): Searches PubMed and ClinicalTrials.gov and exports research results. This project is maintained in a separate repository.
+
+## Using these projects
+
+Review each project's instructions and test scripts in your environment. Never commit API keys, passwords, personal data, or local account files. Be careful not to submit sensitive information to external services.
