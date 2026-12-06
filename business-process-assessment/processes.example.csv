@@ -1,0 +1,4 @@
+process,monthly_volume,minutes_per_item,loaded_hourly_cost,automation_fraction,review_minutes_per_item,monthly_tool_cost,implementation_cost,risk
+Invoice review,400,8,35,0.7,2,60,1500,medium
+Weekly reporting,4,180,45,0.8,30,30,600,low
+Employee onboarding,12,90,40,0.6,20,50,1000,high
