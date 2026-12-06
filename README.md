@@ -14,3 +14,7 @@ A collection of automation projects for research, reporting, and other practical
 ## Using these projects
 
 Review each project's instructions and test scripts in your environment. Never commit API keys, passwords, personal data, or local account files. Be careful not to submit sensitive information to external services.
+
+## Business process assessment
+
+[Automation assessment toolkit](business-process-assessment/README.md): process discovery, modeled ROI, integration guidance and reusable agent skill.
